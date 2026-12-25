@@ -1,0 +1,17 @@
+node_modules/
+server/dist/
+web/dist/
+data/
+tmp/
+dist-package/
+models/
+config.env
+.env
+.env.*
+*.secret
+*.log
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+.workbuddy-ai/
